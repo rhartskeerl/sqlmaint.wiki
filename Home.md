@@ -20,8 +20,8 @@ In the second step the actual account is created. By default this is a group Man
 
 ## Examples
 
-* [Using the SQL Agent to schedule the PowerShell script for a single server](using-scheduled-tasks)
-* [Using the Windows Task scheduler to schedule the script for a group of servers](using-sql-agent)
+* [Using the SQL Agent to schedule the PowerShell script for a single server](using-sql-agent)
+* [Using the Windows Task scheduler to schedule the script for a group of servers](using-scheduled-tasks)
 
 ## Security
 

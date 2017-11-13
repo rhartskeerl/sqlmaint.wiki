@@ -8,9 +8,9 @@ In the example a PowerShell script is created as a wrapper to get a list of serv
 
 ## Step 1 - Create the PowerShell script wrapper
 
-In this script a connection is made to a Central Management Server (sql-04\sql1) and the set is filtered to retrieve only the servers that are part of group DC1. You can adjust this query to your needs. The result is stored in $serverList. Using a foreach loop a job is created for every server specifying the Sql-Maintenance script with the desired parameters. The servername is dynamically added.
+In this script a connection is made to a Central Management Server (sql-04\sql1) and the set is filtered to retrieve only the servers that are part of group DC1. You can adjust this query to your needs. The result is stored in **$serverList**. Using a foreach loop a job is created for every server specifying the Sql-Maintenance script with the desired parameters. The servername is dynamically added.
 
-Finally the script waits for the jobs to finish. The jobs run in the background and if this final step is not included the jobs will not run at all.
+Finally the script waits for the jobs to finish. The jobs run in the background and if this final step is not included the jobs will not run at all because the script will terminate.
 
 ```
 $centralManagementServer = 'sql-04\sql1'
@@ -51,7 +51,7 @@ Save this as a PowerShell script and store it in a folder. In this example it is
 
 ## Step 2 - Create the scheduled task
 
-Then run the following PowerShell commands from an elevated prompt to schedule the script. In this example it runs daily at 2am.
+Run the following PowerShell commands from an elevated prompt to schedule the script. In this example it runs daily at 2am.
 
 ```
 $action = New-ScheduledTaskAction -Execute "powershell.exe" -Argument "C:\install\BackupDatabases.ps1"
